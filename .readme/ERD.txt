@@ -1,0 +1,47 @@
+ENTITY RELATIONSHIP DIAGRAM IN TEXT
+
+inventory-service{
+
+    inventories{
+        id
+        product_id
+        branch_id
+        price
+        cost
+        quantity_on_hand
+        quantity_reserved
+        restock_level
+    }
+
+    inventory_transactions{
+        id
+        product_id
+        branch_id
+        reference_id
+        quantity_change
+        transaction_type
+        transaction_time
+    }
+
+    restocks{
+        id
+        quantity
+        unit_price
+        discount
+        total_price
+        restock_code
+        product_id
+        branch_id
+        supplier_id
+    }
+
+    suppliers{
+        id
+        title
+        first_name
+        last_name
+        email
+        phone_number
+    }
+
+}
